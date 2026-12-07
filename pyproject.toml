@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "introspection-check"
+version = "0.1.0"
+description = "Check one saved OAuth introspection response and print accept, reject, or ask."
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["oauth", "introspection", "rfc7662", "rfc9701", "jwt", "audience", "scope", "resource-server"]
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/introspection-check"
+Issues = "https://github.com/bde-labs/introspection-check/issues"
+
+[project.scripts]
+introspection-check = "introspection_check.cli:main"
+
+[tool.setuptools]
+packages = ["introspection_check"]
