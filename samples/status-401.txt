@@ -1,0 +1,4 @@
+HTTP/1.1 401 Unauthorized
+Date: not-a-date
+
+ignored
